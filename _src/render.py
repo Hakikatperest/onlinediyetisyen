@@ -182,7 +182,7 @@ FOOTER = f'''<footer class="site">
       <span>© <span id="yil">2026</span> Online Diyetisyen — {DYT}. Tüm hakları saklıdır.</span>
       <span>www.onlinediyetisyen.online</span>
     </div>
-    {_w4_tam()}
+    {_w4_tam('@media (max-width:768px){a.w4i-bag{margin-bottom:70px!important}}')}
   </div>
 </footer>
 <script>
