@@ -10,6 +10,7 @@ Bunun yerine `Service` + `areaServed` kullanılır — "bu hizmet o ile veriliyo
 demenin doğru ve dürüst yolu budur.
 """
 import json
+from w4_imza import imza_ic as _w4_ic, imza_tam as _w4_tam  # Web4Medya imzası tek kaynak
 import turkce as T
 from content import SITE, DYT, TEL_HREF, TEL_GORUNEN, WA
 
@@ -181,6 +182,7 @@ FOOTER = f'''<footer class="site">
       <span>© <span id="yil">2026</span> Online Diyetisyen — {DYT}. Tüm hakları saklıdır.</span>
       <span>www.onlinediyetisyen.online</span>
     </div>
+    {_w4_tam()}
   </div>
 </footer>
 <script>
