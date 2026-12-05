@@ -11,7 +11,7 @@ image: online-diyetisyen-tugba-seker.webp|1280|720
 alt: Online Diyetisyen Tuğba Şeker Ağaç — diyette dışarıda yemek rehberi
 sub: “Diyet yapıyorum ama bu akşam arkadaşlarımla dışarı çıkacağım. Ne yiyeceğim?” Amaç dışarıda yemek yemeyi bırakmak değil; dışarıda da seçimlerinizi yönetebilmek.
 card: Restoranda, kebapçıda, kafede ve fast food'da diyet nasıl sürdürülür? Kebap da yiyebilirsiniz. :) Önemli olan genel düzeniniz.
-readnext: aksam-yemeginde-ne-yemeli, tatli-krizi, ekmek-kilo-aldirir-mi, bir-muz-diyeti-bozar-mi
+readnext: aksam-yemeginde-ne-yemeli, tatli-krizi, ekmek-kilo-aldirir-mi, bir-muz-diyeti-bozar-mi, yilbasinda-kilo-almadan-beslenme
 cta_h: Beslenme planınızı gerçek hayatınıza uyarlayalım
 wa: Merhaba, sık dışarıda yemek yiyorum. Online diyetisyen desteği hakkında bilgi almak istiyorum.
 ---

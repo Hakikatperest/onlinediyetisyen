@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://onlinediyetisyen.online/blog/</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -51,6 +51,12 @@
   <url>
     <loc>https://onlinediyetisyen.online/blog/diyette-disarida-ne-yenir/</loc>
     <lastmod>2026-09-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://onlinediyetisyen.online/blog/yilbasinda-kilo-almadan-beslenme/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

@@ -11,7 +11,7 @@ image: online-diyetisyen-numarasi.webp|1280|720
 alt: Online Diyetisyen Tuğba Şeker Ağaç — sürekli tatlı istemenin 10 nedeni
 sub: Her tatlı yeme isteği iradesizlik değildir. Dyt. Tuğba Şeker Ağaç, tatlı krizinin arkasındaki 10 nedeni tek tek anlatıyor.
 card: “Benim çok ciddi bir tatlı krizim var.” Her tatlı yeme isteği iradesizlik değildir; önce tatlı isteğinin neden oluştuğuna bakalım.
-readnext: neden-surekli-acikiyorum, saglikli-atistirmaliklar, aksam-yemeginde-ne-yemeli, diyette-disarida-ne-yenir
+readnext: neden-surekli-acikiyorum, saglikli-atistirmaliklar, aksam-yemeginde-ne-yemeli, diyette-disarida-ne-yenir, yilbasinda-kilo-almadan-beslenme
 cta_h: Tatlı krizinin nedenini birlikte bulalım
 wa: Merhaba, sürekli tatlı krizleri yaşıyorum. Online diyetisyen desteği hakkında bilgi almak istiyorum.
 ---

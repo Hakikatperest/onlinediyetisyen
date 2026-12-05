@@ -11,7 +11,7 @@ image: online-diyetisyen.webp|1200|1050
 alt: Online Diyetisyen Tuğba Şeker Ağaç — ödem ve tartıdaki değişimler
 sub: “Bugün tartıda 1 kilo fazla çıktım. Ödem mi yaptım?” Tartıdaki her artış yağ artışı değildir. Dyt. Tuğba Şeker Ağaç ödemi ve tartı dalgalanmalarını anlatıyor.
 card: “Bir gecede 2 kilo aldım, yağlanmış olabilir miyim?” Tartıdaki her artış yağ değildir. Ödem çayları gerçekten işe yarıyor mu?
-readnext: kalori-acigi-nedir, karbonhidrat-kilo-aldirir-mi, kadinlar-neden-kilo-veremiyor, bolgesel-yag-yakimi
+readnext: kalori-acigi-nedir, karbonhidrat-kilo-aldirir-mi, kadinlar-neden-kilo-veremiyor, bolgesel-yag-yakimi, yilbasinda-kilo-almadan-beslenme
 cta_h: Sürecinizi tartıdan fazlasıyla değerlendirelim
 wa: Merhaba, ödem ve tartıdaki değişimler hakkında online diyetisyen desteği almak istiyorum.
 ---
