@@ -127,6 +127,7 @@ HEADER = f'''<header class="nav" id="nav">
     </a>
     <nav class="menu" id="menu">
       <a href="/#hizmetler">Hizmetler</a>
+      <a href="/#uzaktan-diyetisyen">Uzaktan Diyetisyen</a>
       <a href="/#nasil">Nasıl Çalışır</a>
       <a href="/#fiyatlar">Fiyatlar</a>
       <a href="/#hakkinda">Hakkında</a>
@@ -169,6 +170,7 @@ FOOTER = f'''<footer class="site">
         <a href="/#nasil">Nasıl Çalışır</a>
         <a href="/#fiyatlar">Fiyatlar</a>
         <a href="/blog/">Blog</a>
+        <a href="/#uzaktan-diyetisyen">Uzaktan Diyetisyen</a>
         <a href="/online-diyetisyen/">İllere Göre Online Diyetisyen</a>
       </div>
       <div>
