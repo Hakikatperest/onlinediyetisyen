@@ -494,22 +494,6 @@
     h1,.hero h1{word-break:break-word}
   }
 
-  /* ===== Açılış animasyonu ===== */
-  #splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;
-    background:radial-gradient(900px 500px at 50% 35%,var(--green-500),var(--green-800) 60%,var(--green-900));
-    animation:splashOut .7s ease 1.5s forwards}
-  .splash-inner{text-align:center;color:#fff;animation:splashPop .7s cubic-bezier(.2,.8,.2,1) both}
-  .splash-emblem{position:relative;width:108px;height:108px;margin:0 auto 18px;display:grid;place-items:center}
-  .splash-ring{position:absolute;inset:0;border-radius:50%;border:3px solid rgba(255,255,255,.28);
-    border-top-color:#fff;animation:splashSpin .9s linear infinite}
-  .splash-leaf{font-size:3rem;animation:splashBeat 1s ease-in-out infinite}
-  .splash-text{font-size:1.55rem;font-weight:800;letter-spacing:-.02em}
-  .splash-sub{font-size:.86rem;opacity:.82;margin-top:6px}
-  @keyframes splashSpin{to{transform:rotate(360deg)}}
-  @keyframes splashBeat{0%,100%{transform:scale(1)}50%{transform:scale(1.13)}}
-  @keyframes splashPop{from{opacity:0;transform:translateY(14px) scale(.95)}to{opacity:1;transform:none}}
-  @keyframes splashOut{to{opacity:0;visibility:hidden}}
-
   /* Hero giriş + ambient */
   .hero .wrap{position:relative;z-index:2}
   @keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
@@ -798,15 +782,6 @@ footer.site::before{content:"";position:absolute;top:0;left:0;right:0;height:4px
 </head>
 
 <body>
-
-<!-- ===== Açılış animasyonu (splash) ===== -->
-<div id="splash" aria-hidden="true">
-  <div class="splash-inner">
-    <div class="splash-emblem"><span class="splash-ring"></span><span class="splash-leaf">🥗</span></div>
-    <div class="splash-text">Online Diyetisyen</div>
-    <div class="splash-sub">Dyt. Tuğba Şeker Ağaç · sağlıklı yaşam yükleniyor…</div>
-  </div>
-</div>
 
 <!-- ===== Topbar ===== -->
 <div class="topbar">
@@ -1518,8 +1493,7 @@ footer.site::before{content:"";position:absolute;top:0;left:0;right:0;height:4px
 </a>
 
 <script>
-  // splash: animasyon bitince DOM'dan kaldır (CSS zaten 1.5sn'de gizliyor)
-  setTimeout(function(){var s=document.getElementById('splash');if(s){s.remove();}},2300);
+    
   // year
   document.getElementById('yil').textContent = new Date().getFullYear();
   // mobile menu
