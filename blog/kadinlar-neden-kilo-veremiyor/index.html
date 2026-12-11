@@ -46,7 +46,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
   :root{
@@ -236,6 +236,18 @@
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .7s cubic-bezier(.16,.8,.3,1)}
   .reveal.is-visible{opacity:1;transform:none}
   @media (prefers-reduced-motion: reduce){.reveal{opacity:1!important;transform:none!important}}
+
+/* ===== umutyanardag tasarım dili — yeşil ana renk (2026-12-11) ===== */
+:root{--g4:linear-gradient(90deg,#1a73e8,#ea4335 36%,#fbbc05 66%,#34a853)}
+body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+h1,h2,h3,h4{font-family:"Sora",sans-serif;letter-spacing:-.015em}
+.btn{border-radius:999px}
+.btn-wa{box-shadow:0 8px 20px -8px rgba(39,149,93,.6)}
+.btn-ghost{position:relative;border:2.5px solid transparent;border-radius:999px;background:linear-gradient(#fff,#fff) padding-box,var(--g4) border-box;color:#1f1f1f;font-weight:700}
+.btn-ghost:hover{transform:translateY(-2px)}
+footer.site{position:relative}
+footer.site::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--g4)}
+.art-hero h1::after{content:"";display:block;width:64px;height:4px;border-radius:999px;background:var(--g4);margin:16px 0 0}
 </style>
 
 <!-- ===== Schema.org ===== -->

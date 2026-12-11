@@ -264,3 +264,15 @@ a.ulas-tel:hover,a.ulas-tel:focus-visible{text-decoration:underline;text-underli
   .ulas-btnler{flex-direction:column;align-items:stretch}
   .ulas-btnler .btn{justify-content:center;text-align:center}
 }
+
+/* ===== umutyanardag tasarım dili — yeşil ana renk (2026-12-11) ===== */
+:root{--g4:linear-gradient(90deg,#1a73e8,#ea4335 36%,#fbbc05 66%,#34a853)}
+body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+h1,h2,h3,h4{font-family:"Sora",sans-serif;letter-spacing:-.015em}
+.btn{border-radius:999px}
+.btn-wa{box-shadow:0 8px 20px -8px rgba(39,149,93,.6)}
+.btn-ghost{position:relative;border:2.5px solid transparent;border-radius:999px;background:linear-gradient(#fff,#fff) padding-box,var(--g4) border-box;color:#1f1f1f;font-weight:700}
+.btn-ghost:hover{transform:translateY(-2px)}
+footer.site{position:relative}
+footer.site::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--g4)}
+.lok-hero h1::after{content:"";display:block;width:64px;height:4px;border-radius:999px;background:var(--g4);margin:16px 0 0}
