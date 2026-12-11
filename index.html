@@ -41,7 +41,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://www.youtube-nocookie.com">
 <link rel="preconnect" href="https://i.ytimg.com">
 
@@ -553,6 +553,23 @@
 .prose ul.ud-list{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:10px}
 .prose ul.ud-list li{position:relative;padding-left:30px;color:#374a40;font-size:1.03rem;line-height:1.55}
 .prose ul.ud-list li::before{content:"✓";position:absolute;left:0;top:0;color:var(--green-600);font-weight:800}
+
+/* ===== umutyanardag tasarım dili — yeşil ana renk (2026-12-11) ===== */
+:root{--g4:linear-gradient(90deg,#1a73e8,#ea4335 36%,#fbbc05 66%,#34a853)}
+body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3,h4,.hero h1,.sec-head h2,.rev-badge .big,.num,.stat-num{font-family:"Sora",sans-serif;letter-spacing:-.015em}
+#ne-is-yapar,#rehber,#fiyatlar,#sss{background:#f6faf8!important}
+.sec-head h2{position:relative;display:inline-block;padding-bottom:16px}
+.sec-head h2::after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:64px;height:4px;border-radius:999px;background:var(--g4)}
+.kicker{background:var(--green-100);color:var(--green-700)}
+.btn{border-radius:999px}
+.btn-wa{box-shadow:0 8px 20px -8px rgba(39,149,93,.6)}
+.btn-ghost{position:relative;border:2.5px solid transparent;border-radius:999px;background:linear-gradient(#fff,#fff) padding-box,var(--g4) border-box;color:var(--ink);font-weight:700}
+.btn-ghost:hover{transform:translateY(-2px);background:linear-gradient(#f7fbff,#f7fbff) padding-box,var(--g4) border-box}
+.rev-card,.serv-card,.rev-badge{border-radius:16px}
+footer.site{position:relative}
+footer.site::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--g4)}
+.hero-leaves{display:none}
 </style>
 
 <!-- ===== Schema.org ===== -->
