@@ -4,7 +4,7 @@ h1: 2026’da Neden Sürekli Acıkıyorum? Yemekten Sonra Bile Aç Hissetmenin 1
 title: Neden Sürekli Acıkıyorum? Yemekten Sonra Bile Aç Hissetmenin 10 Nedeni
 crumb: Neden Sürekli Acıkıyorum
 kicker: Yeme Davranışı
-desc: Yemekten sonra bile aç mı hissediyorsunuz? Protein ve lif eksikliği, çok az yemek, uyku, stres, hızlı yemek… Sürekli acıkmanın 10 nedeni, gece ve sabah açlığı — diyetisyen anlatıyor.
+desc: Neden sürekli acıkıyorum sorusunun 10 nedeni: protein ve lif eksikliği, az yemek, uyku, stres, hızlı yemek. Neden sürekli acıkıyorum, gece ve sabah açlığı.
 og_desc: İyi bir diyet sizi bütün gün aç bırakıp akşam iradenizi test eden bir sistem olmamalı. Kendinizi aç bırakmadan da kilo verme sürecinizi yönetebilirsiniz.
 keywords: neden sürekli acıkıyorum, yemekten sonra acıkmak, çok yiyorum ama doymuyorum, gece neden acıkıyorum, sabah çok acıkıyorum, açlık ve iştah farkı, sürekli açlık hissi, online diyetisyen
 image: online-diyetisyen-iletisim.webp|1280|720

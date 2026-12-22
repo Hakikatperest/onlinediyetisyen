@@ -4,7 +4,7 @@ h1: 2026'da Ödem Nasıl Atılır? Ödem Attıran Çaylar Gerçekten İşe Yarı
 title: Ödem Nasıl Atılır? Ödem Attıran Çaylar Gerçekten İşe Yarıyor mu?
 crumb: Ödem Nasıl Atılır
 kicker: Tartı ve Vücut Suyu
-desc: Bir gecede 1-2 kilo mu aldınız? Tartıdaki her artış yağ değildir. Ödemin nedenleri, tuz, regl dönemi, ödem çayları ve ne zaman doktora gitmeniz gerektiği diyetisyen gözüyle.
+desc: Ödem nasıl atılır: tuz, regl dönemi ve ödem çaylarının etkisi diyetisyen gözüyle. Ödem nasıl atılır, tartıdaki artış neden hep yağ değildir, bu yazıda.
 og_desc: Bir sabah şiş uyanmanız, dün yağlandığınız anlamına gelmez. Ödem geçicidir; önemli olan vücudunuzu dinlemek ve süreci doğru değerlendirmektir.
 keywords: ödem nasıl atılır, ödem attıran çaylar, ödem neden olur, tuz ödem yapar mı, regl döneminde şişkinlik, bir gecede kilo aldım, online diyetisyen
 image: online-diyetisyen.webp|1200|1050

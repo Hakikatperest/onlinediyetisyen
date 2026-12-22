@@ -4,7 +4,7 @@ h1: 2026'da Diyet Yaparken Dışarıda Ne Yenir? Restoran, Kafe ve Fast Food Reh
 title: Diyette Dışarıda Ne Yenir? Restoran, Kafe ve Fast Food Rehberi
 crumb: Diyette Dışarıda Ne Yenir
 kicker: Sosyal Hayat ve Diyet
-desc: Diyet yaparken kebap, döner, lahmacun, pizza, hamburger yenir mi? Restoran, kafe ve fast food'da nasıl seçim yapılır, “nasıl olsa bozuldu” düşüncesi nasıl yönetilir? Diyetisyen anlatıyor.
+desc: Diyette dışarıda ne yenir: restoran, kafe ve fast food'da kebap, döner, pizza ve hamburger seçimi. Diyette dışarıda ne yenir sorusuna diyetisyen rehberi.
 og_desc: Diyet yapmak sosyal hayatınızdan vazgeçmek değildir. İyi bir beslenme planı sadece ideal günlerinizde değil, gerçek hayatınızda da çalışabilen plandır.
 keywords: diyette dışarıda ne yenir, restoranda diyet, diyette kebap yenir mi, döner diyette yenir mi, pizza diyet, hamburger diyette yenir mi, kafede ne içilir, online diyetisyen
 image: online-diyetisyen-tugba-seker.webp|1280|720

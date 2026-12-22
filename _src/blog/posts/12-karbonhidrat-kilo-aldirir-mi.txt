@@ -4,7 +4,7 @@ h1: 2026’da Karbonhidrat Kilo Aldırır mı? Diyette Ekmek, Pilav ve Makarna Y
 title: Karbonhidrat Kilo Aldırır mı? Diyette Pilav ve Makarna Yenir mi?
 crumb: Karbonhidrat Kilo Aldırır mı
 kicker: Beslenme
-desc: Karbonhidrat kilo aldırır mı, kilo vermek için karbonhidratı kesmek gerekir mi? Pilav, makarna, akşam karbonhidrat, insülin direnci ve hangi karbonhidratlar daha sağlıklı — diyetisyen anlatıyor.
+desc: Karbonhidrat kilo aldırır mı, pilav ve makarna diyette yenir mi sorularına diyetisyen yanıtı. Karbonhidrat kilo aldırır mı, hangi karbonhidratlar daha sağlıklı.
 og_desc: Diyet yapmak ekmekten, pilavdan veya makarnadan korkmak demek değildir. Doğru planlandığında karbonhidratlar da dengeli bir beslenmenin parçası olabilir.
 keywords: karbonhidrat kilo aldırır mı, kilo vermek için karbonhidrat kesmek, pilav kilo aldırır mı, makarna diyette yenir mi, akşam karbonhidrat, sağlıklı karbonhidratlar, karbonhidrat göbek yapar mı, online diyetisyen
 image: en-iyi-online-diyetisyen.webp|1280|720

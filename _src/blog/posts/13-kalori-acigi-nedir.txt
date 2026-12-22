@@ -4,7 +4,7 @@ h1: 2026’da Kalori Açığı Nedir? Kilo Vermek İçin Kalori Hesaplamak Şart
 title: Kalori Açığı Nedir? Kilo Vermek İçin Kalori Hesaplamak Şart mı?
 crumb: Kalori Açığı Nedir
 kicker: Kilo Yönetimi
-desc: Kalori açığı nedir, nasıl oluşturulur? 500 kalori açıkla haftada kaç kilo verilir, kalori açığı yapıyorum ama neden kilo veremiyorum, kalori saymadan kilo verilir mi? Diyetisyen anlatıyor.
+desc: Kalori açığı nedir, nasıl oluşturulur ve kalori saymadan kilo verilir mi konularını diyetisyen anlatıyor. Kalori açığı nedir sorusunun sade yanıtı bu yazıda.
 og_desc: Kalori açığı oluşturmak zorunda olabilirsiniz; ama hayatınızı kalori hesabına çevirmek zorunda değilsiniz.
 keywords: kalori açığı nedir, kalori açığı nasıl oluşturulur, 500 kalori açığı kaç kilo, kalori açığı yapıyorum kilo veremiyorum, kalori saymadan kilo vermek, kilo vermek için kaç kalori, online diyetisyen
 image: online-diyetisyen-tugba-seker.webp|1280|720

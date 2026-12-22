@@ -4,7 +4,7 @@ h1: 2026'da Ekmek Kilo Aldırır mı? Diyette Ekmek Yemek Gerçekten Yasak mı?
 title: Ekmek Kilo Aldırır mı? Diyette Ekmek Yemek Gerçekten Yasak mı?
 crumb: Ekmek Kilo Aldırır mı
 kicker: Beslenme
-desc: Diyette ekmek yenir mi? Tam buğday, çavdar, ekşi mayalı ve glutensiz ekmek farkı, günde kaç dilim ekmek yenmeli, akşam ekmek kilo aldırır mı? Diyetisyen Tuğba Şeker Ağaç anlatıyor.
+desc: Ekmek kilo aldırır mı sorusuna diyetisyen yanıtı: tam buğday, çavdar, ekşi mayalı ve glutensiz ekmek farkı. Ekmek kilo aldırır mı, günde kaç dilim yenir.
 og_desc: Ekmek yediğiniz için kilo vermeniz durmaz. Bir dilim ekmek de bütün diyetinizi bozmaz. :) Önemli olan beslenmenizin bütününe bakabilmek.
 keywords: ekmek kilo aldırır mı, diyette ekmek yenir mi, tam buğday ekmeği mi beyaz ekmek mi, çavdar ekmeği, ekşi mayalı ekmek, glutensiz ekmek, günde kaç dilim ekmek, online diyetisyen
 image: online-diyetisyen-iletisim.webp|1280|720

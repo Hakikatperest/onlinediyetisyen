@@ -4,7 +4,7 @@ h1: 2026'da Akşam Yemeğinde Ne Yemeliyim? Kilo Vermek İçin İdeal Akşam Tab
 title: Akşam Yemeğinde Ne Yemeli? Kilo Verirken İdeal Akşam Tabağı
 crumb: Akşam Yemeğinde Ne Yemeli
 kicker: Öğün Düzeni
-desc: Akşam karbonhidrat, ekmek, pilav, makarna yenir mi? Sadece salata doğru mu, akşam yemeği saat kaçta yenmeli? Kilo verirken ideal akşam tabağını diyetisyen anlatıyor.
+desc: Akşam yemeğinde ne yemeli sorusuna diyetisyen yanıtı: karbonhidrat, ekmek, pilav ve salata dengesi. Akşam yemeğinde ne yemeli, ideal akşam tabağı nasıl kurulur.
 og_desc: Kilo vermek için akşam yemeğinden korkmanıza gerek yok. İhtiyacınıza uygun, dengeli ve sürdürülebilir bir akşam öğünüyle de hedeflerinize ilerleyebilirsiniz.
 keywords: akşam yemeğinde ne yemeli, diyet akşam yemeği, akşam karbonhidrat yenir mi, akşam ekmek yenir mi, akşam sadece salata, akşam yemeği saat kaçta, ideal akşam tabağı, online diyetisyen
 image: online-diyet-destegi.webp|1200|928

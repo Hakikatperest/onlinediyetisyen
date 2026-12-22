@@ -4,7 +4,7 @@ h1: 2026'da Tatlı Krizi Neden Olur? Sürekli Tatlı İstemenin 10 Nedeni
 title: Tatlı Krizi Neden Olur? Sürekli Tatlı İstemenin 10 Nedeni
 crumb: Tatlı Krizi
 kicker: Yeme Davranışı
-desc: Sürekli tatlı istemek her zaman iradesizlik değildir. Dyt. Tuğba Şeker Ağaç, tatlı krizinin 10 nedenini ve krizde kendinize sormanız gereken soruları anlatıyor.
+desc: Tatlı krizi neden olur sorusunun yanıtı her zaman iradesizlik değildir. Dyt. Tuğba Şeker Ağaç, tatlı krizi yaşatan 10 nedeni ve sorulacak soruları anlatıyor.
 og_desc: Her tatlı yeme isteği iradesizlik değildir. Bazen sürekli tatlı istemenizin altında vücudunuzun ve beslenme düzeninizin verdiği bir mesaj olabilir.
 keywords: tatlı krizi, sürekli tatlı istemek, neden sürekli tatlı istiyorum, tatlı isteği nasıl geçer, gece tatlı krizi, diyette tatlı, online diyetisyen
 image: online-diyetisyen-numarasi.webp|1280|720

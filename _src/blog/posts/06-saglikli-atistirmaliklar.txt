@@ -4,7 +4,7 @@ h1: 2026'da Sağlıklı Atıştırmalıklar: Diyette Ne Yiyebilirim?
 title: Sağlıklı Atıştırmalıklar: Diyette Acıkınca Ne Yiyebilirim?
 crumb: Sağlıklı Atıştırmalıklar
 kicker: Öğün Düzeni
-desc: Ara öğün yapmak şart mı, diyette acıkınca ne yenir? Tatlı sevenler, tuzlu sevenler ve çantada taşımak için pratik sağlıklı atıştırmalık seçeneklerini diyetisyen anlatıyor.
+desc: Sağlıklı atıştırmalıklar: tatlı sevenler, tuzlu sevenler ve çantada taşımak için pratik seçenekler. Diyette acıkınca yenecek sağlıklı atıştırmalıklar listesi.
 og_desc: Ara öğün bir zorunluluk değil, gerektiğinde kullanılabilecek bir araçtır. Asıl soru: “Benim için hangi atıştırmalık, hangi zamanda ve hangi miktarda uygun?”
 keywords: sağlıklı atıştırmalıklar, diyette ne yenir, diyet ara öğün, ara öğün yapmak şart mı, gece acıkınca ne yenir, diyette tatlı isteği, online diyetisyen
 image: online-diyet-destegi.webp|1200|928

@@ -4,7 +4,7 @@ h1: 2026'da Kadınlar Neden Kilo Veremiyor? Kilo Vermeyi Zorlaştıran 10 Gerçe
 title: Kadınlar Neden Kilo Veremiyor? Kilo Vermeyi Zorlaştıran 10 Neden
 crumb: Kadınlar Neden Kilo Veremiyor
 kicker: Kadın Sağlığı ve Kilo
-desc: Diyet yapıyorsunuz ama tartı düşmüyor mu? Kısıtlayıcı diyet, uyku, stres, hormonlar ve hafta sonu döngüsü… Kadınlarda kilo vermeyi zorlaştıran 10 gerçek nedeni diyetisyen anlatıyor.
+desc: Kadınlar neden kilo veremiyor: kısıtlayıcı diyet, uyku, stres, hormonlar ve hafta sonu döngüsü. Kadınlar neden kilo veremiyor sorusunun 10 nedeni bu yazıda.
 og_desc: Kadınlarda kilo verme sürecini yalnızca hormonlarla açıklamak doğru değil. İyi bir diyet en hızlı kilo verdiren değil, hayatınızın içine gerçekten sığabilen diyettir.
 keywords: kadınlar neden kilo veremiyor, kadınlarda kilo verememe nedenleri, hormonlar kilo vermeyi etkiler mi, diyet yapıyorum tartı düşmüyor, PCOS kilo verme, online diyetisyen
 image: online-diyetisyen-tugba-seker.webp|1280|720

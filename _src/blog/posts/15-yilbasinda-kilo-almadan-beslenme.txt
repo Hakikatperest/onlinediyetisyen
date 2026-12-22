@@ -4,7 +4,7 @@ h1: Yılbaşında Kilo Almadan Nasıl Beslenilir? Yılbaşı Sofrasını Yönetm
 title: Yılbaşında Kilo Almadan Nasıl Beslenilir? Yılbaşı Sofrası İçin 7 Kural
 crumb: Yılbaşında Kilo Almadan Beslenme
 kicker: Özel Günler
-desc: Yılbaşında kilo almamak için gün boyu aç kalmayın. Yılbaşı sofrasında ne yenir, tatlı ve alkol diyeti bozar mı, ertesi gün detoks gerekir mi? Diyetisyen gözüyle 7 kural.
+desc: Yılbaşında kilo almadan beslenmek için 7 kural: sofrada ne yenir, tatlı ve alkol nasıl yönetilir. Yılbaşında kilo almadan geçen bir akşamın diyetisyen rehberi.
 og_desc: Bir öğünü bozmakla kilo alınmaz; kilo, “nasılsa bozdum” deyip devam etmeyi bıraktığımızda alınır. Yılbaşı sofrasını yönetmenin 7 kuralı.
 keywords: yılbaşında kilo almamak, yılbaşı sofrasında ne yenir, yılbaşında diyet, yılbaşı diyeti, yılbaşında alkol diyeti bozar mı, yılbaşından sonra detoks, online diyetisyen
 image: online-diyetisyen-tugba.webp|1200|1048

@@ -4,7 +4,7 @@ h1: 2026'da Protein Neden Bu Kadar Önemli? Kilo Vermek İçin Ne Kadar Protein 
 title: Günde Kaç Gram Protein Almalı? Kilo Verirken Ne Kadar Protein Gerekir
 crumb: Günde Kaç Gram Protein
 kicker: Beslenme
-desc: Günde kaç gram protein almalıyım, kilo başına kaç gram protein gerekir? Protein kaynakları, kahvaltıda protein, protein tozu ve öğünlere dağılım — Dyt. Tuğba Şeker Ağaç yanıtlıyor.
+desc: Günde kaç gram protein almalı, kilo başına ne kadar protein gerekir: kaynaklar, kahvaltıda protein ve öğünlere dağılım. Günde kaç gram protein, bu yazıda.
 og_desc: Amaç sadece daha fazla protein tüketmek değil, ihtiyacınız kadar proteini doğru beslenme düzeninin içine yerleştirebilmektir.
 keywords: günde kaç gram protein almalıyım, kilo başına kaç gram protein, kilo vermek için protein, protein kaynakları, kahvaltıda protein, protein tozu kilo verdirir mi, protein eksikliği, online diyetisyen
 image: online-diyetisyen-numarasi.webp|1280|720

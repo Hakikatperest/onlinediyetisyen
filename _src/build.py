@@ -278,12 +278,54 @@ DESC_KALIPLARI = [
 ]
 
 
+# Meta description kuralı (tüm siteler): düz cümle, ≤160 karakter, sayfanın hedef kelimesi
+# ("<il> online diyetisyen") en az 2 kez. DESC_KALIPLARI görünür hero alt yazısıdır ve DEĞİŞMEZ;
+# arama sonucu açıklaması buradan, aynı kalıp sırasıyla üretilir. Her kalıbın uzun ve kısa hâli var.
+META_KALIPLARI = [
+    ("{kw} desteği: video görüşme, kişiye özel öğün planı ve düzenli takip. {kw} görüşmelerini {dyt} yürütür.",
+     "{kw} desteği: video görüşme, kişiye özel plan ve takip. {kw} görüşmelerini {dyt} yürütür."),
+    ("{kw} ile uzaktan beslenme danışmanlığı. {il} sofrası plana nasıl uyarlanır, {kw} görüşmesi nasıl işler, bu sayfada.",
+     "{kw} ile uzaktan beslenme danışmanlığı. {kw} görüşmesi nasıl işler, bu sayfada."),
+    ("{kw} rehberi: yerel sofra düzeni, mevsimsel beslenme ve takip süreci. {kw} görüşmeleri video üzerinden yapılır.",
+     "{kw} rehberi: yerel sofra, mevsimsel beslenme ve takip. {kw} görüşmeleri videoyla yapılır."),
+    ("{kw} ile beslenme takibi: ulaşım süresi olmadan, kendi mutfağınıza göre kurulan kişiye özel plan. {kw} görüşmeleri videoyla yapılır.",
+     "{kw} ile beslenme takibi: kendi mutfağınıza göre kişiye özel plan. {kw} görüşmeleri videoyla yapılır."),
+    ("{kw} ile {il} yemeklerini plandan çıkarmadan kilo yönetimi. {kw} danışmanlığını {dyt} uzaktan yürütür.",
+     "{kw} ile yerel yemekleri plandan çıkarmadan kilo yönetimi. {kw} danışmanlığı uzaktan yürür."),
+    ("{kw} ile kişiye özel diyet programı: yerel sofra hesaba katılarak hazırlanan plan. {kw} takibi video görüşmeyle sürer.",
+     "{kw} ile kişiye özel diyet programı ve yerel sofraya göre plan. {kw} takibi video görüşmeyle sürer."),
+    ("{kw} sayfası: yöresel yemeklerin plandaki yeri, mevsim etkisi ve görüşme akışı. {kw} desteğini {dyt} verir.",
+     "{kw} sayfası: yöresel yemeklerin plandaki yeri ve görüşme akışı. {kw} desteğini {dyt} verir."),
+    ("{kw} ile uzaktan beslenme danışmanlığı: yasak listesi değil, {il} sofrasına göre kurulan düzen. {kw} görüşmeleri videoyla yapılır.",
+     "{kw} ile yasak listesi değil, {il} sofrasına göre kurulan düzen. {kw} görüşmeleri videoyla yapılır."),
+]
+assert len(META_KALIPLARI) == len(DESC_KALIPLARI)
+META_SON_CARE = "{kw} ile uzaktan beslenme danışmanlığı. {kw} görüşmeleri videoyla yapılır."
+META_AZAMI = 160
+
+
+def meta_denetle(d, yer):
+    """Üretici korkuluğu: kurala uymayan meta description ile sayfa yazılmaz."""
+    if len(d) > META_AZAMI or "?" in d:
+        raise ValueError(f"{yer}: meta description kuralı (≤{META_AZAMI}, soru yok) → {len(d)} · {d}")
+    return d
+
+
 def il_meta(p, tohum):
+    """(title, görünür alt yazı, meta description) döndürür."""
     il = T.baslik(p["il"])
-    t = TITLE_KALIPLARI[_bidx(p['il'], 'title')].format(il=il)
-    d = DESC_KALIPLARI[_bidx(p['il'], 'desc')].format(
+    ti = _bidx(p['il'], 'title')
+    t = TITLE_KALIPLARI[ti].format(il=il)
+    gorunen = DESC_KALIPLARI[_bidx(p['il'], 'desc')].format(
         il=il, ilDE=T.bulunma(il), dyt=C.DYT)
-    return t, d
+    # hedef kelime title'daki sırayla: "{il} İçin Online Diyetisyen…" başlığında "için" korunur
+    kw = f"{il} için online diyetisyen" if "İçin Online Diyetisyen" in TITLE_KALIPLARI[ti] else f"{il} online diyetisyen"
+    # uzun → kısa → her il adına sığan son çare
+    for kalip in META_KALIPLARI[_bidx(p['il'], 'desc')] + (META_SON_CARE,):
+        meta = kalip.format(kw=kw, il=il, dyt=C.DYT)
+        if len(meta) <= META_AZAMI:
+            break
+    return t, gorunen, meta_denetle(meta, il)
 
 
 # --------------------------------------------------------------- İL SAYFASI
@@ -311,7 +353,7 @@ def il_sayfasi(il, zorla=False):
     gorseller = R.gorsel_sec(tohum, 2 if len(ilceler) <= 6 else 3)
     hero_gorsel = gorseller[0][0]
 
-    baslik, aciklama = il_meta(p, tohum)
+    baslik, gorunen_aciklama, aciklama = il_meta(p, tohum)
     h1 = f"{ad} Online Diyetisyen"
 
     kirintilar = [("Ana Sayfa", SITE + "/"),
@@ -377,7 +419,7 @@ def il_sayfasi(il, zorla=False):
     govde = f'''<section class="lok-hero"><div class="wrap">
 <span class="rozet">📍 {ad} · Online görüşme</span>
 <h1>{h1}</h1>
-<p class="sub">{aciklama}</p>
+<p class="sub">{gorunen_aciklama}</p>
 {R.HERO_CTA}
 </div></section>
 <article class="article"><div class="wrap">
@@ -675,8 +717,22 @@ def main():
 
 
 # --------------------------------------------------------- KONU / HUB SAYFASI
+# Konu sayfalarının meta description'ı (görünür alt yazı konular.py'deki desc'tir, değişmez).
+KONU_META = {
+    "online-diyetisyen-nedir": "Online diyetisyen nedir, görüşme nasıl yapılır, yüz yüze görüşmeden farkı ne, kimler için uygun. Online diyetisyen nedir sorusuna diyetisyen gözünden yanıt.",
+    "online-diyetisyen-fiyatlari": "Online diyetisyen ücretleri program süresi, görüşme sıklığı ve hizmet kapsamına göre değişir. Online diyetisyen ücretleri neye göre belirlenir, bu sayfada.",
+    "online-diyetisyen-avantajlari": "Online diyetisyenin avantajları ve sınırları: hangi durumda uzaktan, hangi durumda yüz yüze görüşme uygun. Online diyetisyenin avantajları abartısız anlatılır.",
+    "online-diyet-turleri": "Diyet türleri: aralıklı oruç, düşük karbonhidrat, Akdeniz tipi ve yüksek protein. Diyet türleri arasındaki gerçek fark ve hangisinin kime uygun olduğu.",
+    "diyete-nasil-baslanir": "Diyete nasıl başlanır: beslenme kaydı, tahlil kontrolü, öğün saatleri ve gerçekçi hedef. Diyete nasıl başlanır sorusunun ilk hafta için adım adım yanıtı.",
+    "diyette-sik-yapilan-hatalar": "Diyette sık yapılan hatalar: öğün atlamak, her gün tartılmak, tek besini suçlamak. Diyette sık yapılan hatalar yerine ne yapılması gerektiği anlatılıyor.",
+}
+HUB_META = ("İllere göre online diyetisyen sayfaları: yerel sofra düzeni, görüşme akışı ve bölgelere göre il listesi. "
+            "İllere göre online diyetisyen rehberi 81 ili kapsar.")
+
+
 def konu_sayfasi(k):
     url = f"{SITE}/{k['slug']}/"
+    meta = meta_denetle(KONU_META[k["slug"]], k["slug"])   # yeni konu eklenirse burada KeyError: açıklamasını yaz
     kirintilar = [("Ana Sayfa", SITE + "/"),
                   ("Online Diyetisyen", HUB_URL),
                   (k["h1"].rstrip("?"), url)]
@@ -710,11 +766,11 @@ def konu_sayfasi(k):
 {chr(10).join(parcalar)}
 </div></article>'''
 
-    schema = R.schema_bloklari(url=url, baslik=k["title"], aciklama=k["desc"],
+    schema = R.schema_bloklari(url=url, baslik=k["title"], aciklama=meta,
                                kirintilar=kirintilar, sss=k["sss"], alan_adi="Türkiye",
                                alan_tipi="Country", guncelleme=BUGUN,
                                ana_gorsel=gorseller[0][0])
-    html = R.sayfa(url=url, baslik=k["title"], aciklama=k["desc"], h1=k["h1"],
+    html = R.sayfa(url=url, baslik=k["title"], aciklama=meta, h1=k["h1"],
                    hero_alt=gorseller[0][0], kirintilar=kirintilar, govde=govde,
                    schema=schema, guncelleme=BUGUN)
     return dict(tur="konu", url=url, yol=os.path.join(KOK, k["slug"], "index.html"),
@@ -783,10 +839,11 @@ hazırlandıkça ekleniyor.</p>
 {cta_html(dict(il="ADANA"), tohum)}
 <p class="guncelleme">Son güncelleme: {BUGUN} · İçerik sorumlusu: {C.DYT}</p>
 </div></article>'''
-    schema = R.schema_bloklari(url=url, baslik=baslik, aciklama=desc, kirintilar=kirintilar,
+    meta = meta_denetle(HUB_META, "hub")
+    schema = R.schema_bloklari(url=url, baslik=baslik, aciklama=meta, kirintilar=kirintilar,
                                sss=[], alan_adi="Türkiye", alan_tipi="Country",
                                guncelleme=BUGUN, ana_gorsel=g[0])
-    html = R.sayfa(url=url, baslik=baslik, aciklama=desc, h1="İllere Göre Online Diyetisyen",
+    html = R.sayfa(url=url, baslik=baslik, aciklama=meta, h1="İllere Göre Online Diyetisyen",
                    hero_alt=g[0], kirintilar=kirintilar, govde=govde, schema=schema,
                    guncelleme=BUGUN)
     return dict(tur="hub", url=url, yol=os.path.join(KOK, "online-diyetisyen", "index.html"),

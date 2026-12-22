@@ -4,7 +4,7 @@ h1: 2026'da Metabolizma Nasıl Hızlandırılır? Metabolizmayı Gerçekten Ne E
 title: Metabolizma Nasıl Hızlandırılır? Metabolizmayı Gerçekten Ne Etkiler?
 crumb: Metabolizma Nasıl Hızlandırılır
 kicker: Metabolizma
-desc: "Metabolizmam çalışmıyor" demeden önce okuyun. Kas kütlesi, günlük hareket, uyku, stres, hormonlar ve çevre sıcaklığı metabolizmayı nasıl etkiler? Diyetisyen anlatıyor.
+desc: Metabolizma nasıl hızlandırılır: kas kütlesi, günlük hareket, uyku, stres ve hormonların etkisi. Metabolizma nasıl hızlandırılır sorusunu diyetisyen yanıtlıyor.
 og_desc: Metabolizma “çalışıyor” veya “çalışmıyor” diye ikiye ayrılabilecek basit bir sistem değil. Tek bir mucize besin aramak yerine bütün sisteme bakalım.
 keywords: metabolizma nasıl hızlandırılır, metabolizmayı hızlandıran yiyecekler, metabolizma yavaşladı, metabolizmam çalışmıyor, kahverengi yağ dokusu, kabızlık ve metabolizma, online diyetisyen
 image: en-iyi-online-diyetisyen.webp|1280|720
